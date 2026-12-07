@@ -1,95 +1,148 @@
-# Sathik-Vishmika-Perera
-
-<!-- 
-  Hi there! This is your GitHub profile README — it shows up when people visit github.com/Sathik
-  Made with ❤️ from Negombo, Sri Lanka
--->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1000&color=00FFAA&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Sathik+Perera!;Cyber-Security+Student+%7C;+Sri+Lanka" alt="Typing SVG" />
+
+# SATHIK VISHMIKA PERERA
+
+### Cybersecurity | Network Security | Ethical Hacking
+
+![Security](https://img.shields.io/badge/CYBERSECURITY-00FF00?style=for-the-badge)
+![Networking](https://img.shields.io/badge/NETWORKING-000000?style=for-the-badge&logo=cisco)
+![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux)
+
+**HACK. LEARN. SECURE. REPEAT.**
+
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sathik&theme=radical&no-frame=true&margin-w=15&margin-h=15&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
-<br/>
+---
 
 ## 👨‍💻 About Me
 
-Passionate Cyber Security UG in Sri Lanka.  
-I love turning ideas into clean, scalable, and user-friendly applications.  
-Currently focused on **[your main focus — e.g. full-stack web apps / mobile / backend systems / AI integrations]**.
+- 🇱🇰 Based in Sri Lanka
+- 🎓 BSc (Hons) Cyber Security Undergraduate
+- 🎓 Pearson BTEC Level 5 HND in Digital Technologies (Cyber Security)
+- 💼 Former Network Operations Centre Intern at SLT-Mobitel
+- 🛡️ Cisco Junior Cybersecurity Analyst
+- 🔭 Currently developing SecureSDN
+- 🌱 Learning Penetration Testing, Machine Learning and Network Security
+- 🎯 Interested in SOC Operations and Threat Detection
 
-- 🌱 Currently learning/exploring: **[Next.js 15 / TypeScript / Go / AI tools / whatever you're into right now]**
-- 👨‍💼 Open to: Remote opportunities, freelance projects, collaborations
-- 💬 Ask me about: **[React, Node.js, Python, databases, system design, etc.]**
-- 📫 Reach me: **sathikbusinees6@gmail.com** or via [LinkedIn](https://www.linkedin.com/in/sathik-perera)
+---
 
+## 🎓 Education
 
-<br/>
+- BSc (Hons) Cyber Security (Top-up)
+- Pearson BTEC Level 5 HND in Digital Technologies (Cyber Security)
+- SLT-Mobitel Nebula Institute of Technology
 
-## 🛠️ Tech Stack & Skills
+---
+
+## ⚡ Technical Skills
+
+### Cybersecurity & Networking
+
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Tools & Platforms
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ SecureSDN
+
+**Secure SDN Architecture with Intelligent Attack Detection and Automated Mitigation**
+
+- Software-Defined Networking
+- Machine Learning-based attack detection
+- Random Forest classification
+- Automated attack mitigation
+- Real-time monitoring dashboard
+
+**Technologies:** Python, Mininet, Ryu, Scikit-learn
+
+**Status:** In Development
+
+### 🔐 Password Wallet with OTP & Biometric Authentication
+
+A cybersecurity project focused on secure password management and multi-factor authentication.
+
+**Technologies:** Node.js, React, JWT, WebAuthn
+
+[View Repository](https://github.com/vishmikaperera/password-manager)
+
+### 🌐 Digi-Eco
+
+[View Repository](https://github.com/vishmikaperera/Digi-Eco)
+
+---
+
+## 💼 Work Experience
+
+### SLT-Mobitel
+
+**Network Operations Centre Intern**
+
+March 2026 – September 2026
+
+Areas of interest and experience:
+
+- Network Operations
+- Network Monitoring
+- Network Infrastructure
+- Technical Troubleshooting
+
+---
+
+## 📜 Certifications
+
+- Cisco Junior Cybersecurity Analyst
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,nestjs,python,django,flask,postgres,mysql,mongodb,redis,docker,kubernetes,git,github,aws,gcp,azure,figma,vscode,linux&perline=10" alt="Skills Icons" />
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishmikaperera&show_icons=true&theme=chartreuse-dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishmikaperera&layout=compact&theme=chartreuse-dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=vishmikaperera&theme=highcontrast&hide_border=true)
+
 </div>
 
-**Core Technologies**  
-Frontend: HTML • CSS • JavaScript • TypeScript • React • Next.js  
-Backend: Node.js • Express • NestJS • Python (Django/Flask)  
-Databases: PostgreSQL • MySQL • MongoDB • Redis  
-DevOps & Tools: Docker • Git • GitHub Actions • AWS / Vercel / Netlify  
-Others: REST APIs • GraphQL • Tailwind CSS • Bootstrap • UI/UX basics
+---
 
-<br/>
+## 🤝 Connect With Me
 
-## 🔥 GitHub Stats
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishmikaperera)
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sathik&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sathik&theme=radical&hide_border=true" alt="Streak Stats" width="48%" />
+
+### 🔐 Stay Curious. Stay Secure.
+
+**Building a safer digital future.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=vishmikaperera&color=green&style=for-the-badge)
+
 </div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sathik&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
-</div>
-
-<br/>
-
-## 🏆 Featured Projects
-
-<!-- Replace these with YOUR real pinned repos or add live links/screenshots -->
-
-| Project | Description | Tech Stack | Links |
-|---------|-------------|------------|-------|
-| **E-Commerce Platform** | Full-featured online store with cart, payments & admin panel | Next.js 14 • TypeScript • Stripe • Prisma • PostgreSQL | [Repo](https://github.com/Sathik/ecommerce-app) • [Live](https://your-demo.vercel.app) |
-| **Task Management App** | Real-time collaborative Kanban board | React • Firebase • Tailwind • Drag & Drop | [Repo](https://github.com/Sathik/taskmaster) |
-| **Personal Finance Tracker** | Budget planner with charts & export | Python • Django • Chart.js • PostgreSQL | [Repo](https://github.com/Sathik/fintrack) |
-| **Portfolio Website** | My own responsive portfolio (you're looking at the GitHub version!) | Next.js • Tailwind • Framer Motion | [Live Site](https://sathik.dev) (if you have one) |
-
-More projects → check my **[Repositories](https://github.com/Sathik?tab=repositories)** tab!
-
-<br/>
-
-## 📊 Activity & Contributions
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Sathik&theme=radical&hide_border=true)](https://git.io/streak-stats)
-
-<br/>
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Sathik.Sathik" alt="Profile Visitors" />
-  <br/><br/>
-  Thanks for stopping by! Let's connect and build something awesome 🚀
-</div>
-
-<!-- 
-  Optional extras you can add later:
-  - Spotify now playing card
-  - Wakatime stats
-  - Quote of the day
-  - Animated snake eating contributions
--->
